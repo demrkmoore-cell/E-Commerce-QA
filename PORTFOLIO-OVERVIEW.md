@@ -19,12 +19,13 @@ I build and document practical QA workflows across web applications, REST APIs, 
 ## Execution evidence
 
 - **E-Commerce QA:** README records 106 manual test executions (92 passed, 13 failed, 1 blocked), 7 Python API tests, and 11 Playwright test functions. The last documented local UI result is 10 passed and 1 expected failure; see the repository's current workflow runs for fresh CI results.
-- **QA Automation Framework:** README records 8 passing local tests across API, UI, and API-to-UI integration coverage; its Actions workflow is configured for a three-operating-system matrix.
+- **QA Automation Framework:** README records 8 passing local tests across API, UI, and API-to-UI integration coverage. [Latest GitHub Actions run #3](https://github.com/demrkmoore-cell/QA-Automation-Framework/actions/runs/45229030072) completed successfully across the Ubuntu, Windows, and macOS matrix on November 23, 2026.
+- **QA API Test Platform:** [Latest GitHub Actions run #23](https://github.com/demrkmoore-cell/QA-API-Test-Platform/actions/runs/45227344892) completed successfully on November 23, 2026, running the PostgreSQL-backed API, database, and Playwright test workflow.
 - **Advanced SQL Testing:** README records 20 passing local tests, including database-constraint and data-validation coverage.
 - **Java Selenium Automation:** README records 16 passing local tests with no failures, errors, or skips. The workflow uploads Maven test reports and available failure screenshots as artifacts.
 - **QA API Test Platform:** CI provisions PostgreSQL, initializes test data, starts the API, and runs the API/database and Playwright suites.
 
-These are project-documented results, not a claim that every workflow is passing at this moment. Open each Actions link above to inspect the latest run and its logs/artifacts.
+These links provide dated CI evidence for the two workflows refreshed on November 23, 2026. CI results can change as code, dependencies, or external services change; open each Actions link to inspect the run details and logs.
 
 ## Suggested starting point
 
