@@ -20,6 +20,9 @@ The suite contains **11 automated test functions: 10 browser/UI tests and 1 API-
 7. Empty product ID
 8. Invalid application route returning HTTP 404
 9. Product API failure simulation returning HTTP 500 and verifying that product cards are not rendered
+
+### Cart validation
+
 10. Cart total validation across product page, cart item, and calculated cart total
 
 ### API-level regression coverage
@@ -115,7 +118,7 @@ The `--headed` option opens a visible browser window while the tests run. Both c
 
 ## Cross-platform CI
 
-GitHub Actions is configured to run the headless Chromium suite on **Ubuntu, Windows, and macOS** with Python 3.11. Each operating system runs the same test command. Check the [Playwright UI Tests workflow](../actions/workflows/playwright-ui-tests.yml) for the latest per-platform results; cross-platform compatibility is not confirmed until those workflow runs finish successfully.
+GitHub Actions is configured to run the headless Chromium suite on **Ubuntu, Windows, and macOS** with Python 3.11. Each operating system runs the same test command. Check the [Playwright UI Tests workflow](https://github.com/demrkmoore-cell/E-Commerce-QA/actions/workflows/playwright-ui-tests.yml) for the latest per-platform results; cross-platform compatibility is not confirmed until those workflow runs finish successfully.
 
 ## Latest Local Result
 
