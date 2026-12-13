@@ -6,6 +6,11 @@ I build and document practical QA workflows across web applications, REST APIs, 
 
 **Core toolkit:** Python · Pytest · Playwright · Java · Selenium WebDriver · JUnit 5 · Maven · Postman · SQL · PostgreSQL · Jira · Git · GitHub Actions
 
+## Tools & Environments
+
+- **Linux:** Hands-on command-line use for navigating project files, running and troubleshooting QA tests, and working with development tools and Docker in a Linux environment.
+- **CI environments:** GitHub Actions workflows across Linux, Windows, and macOS runners.
+
 ## Featured work
 
 | Project | What it demonstrates | Evidence |
