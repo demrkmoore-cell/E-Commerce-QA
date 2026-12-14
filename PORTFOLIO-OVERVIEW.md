@@ -23,6 +23,20 @@ I build and document practical QA workflows across web applications, REST APIs, 
 | **[Advanced SQL Testing](https://github.com/demrkmoore-cell/Advanced-SQL-Testing)** | PostgreSQL relational integrity, order/payment reconciliation, inventory validation, database constraints, executable SQL checks, and Pytest automation. | [SQL validation](https://github.com/demrkmoore-cell/Advanced-SQL-Testing#sql-validation) · [GitHub Actions](https://github.com/demrkmoore-cell/Advanced-SQL-Testing/actions) |
 | **[Java Selenium Automation](https://github.com/demrkmoore-cell/Java-Selenium-Automation)** | Java 17, Selenium WebDriver, JUnit 5, Maven, Page Object Model, explicit waits, login/cart/checkout workflows, failure screenshots, and CI. | [Test coverage](https://github.com/demrkmoore-cell/Java-Selenium-Automation#test-coverage) · [GitHub Actions](https://github.com/demrkmoore-cell/Java-Selenium-Automation/actions) |
 
+## Additional CI/CD Project
+
+**[Azure DevOps QA Pipeline](https://github.com/demrkmoore-cell/Azure-DevOps-QA-Pipeline)**
+
+This project remains part of my broader QA portfolio and demonstrates experience configuring Azure Pipelines alongside my GitHub Actions work.
+
+- Built a TypeScript/Playwright test suite covering smoke, navigation, documentation, search, browser behavior, and responsive workflows.
+- Verified 20 tests passing locally and successful TypeScript type checking.
+- Configured an Azure Pipelines YAML matrix for Linux, Windows, and macOS.
+- Included JUnit and HTML test-report publishing configuration.
+- **Verification note:** The pipeline YAML and local test suite are available in the repository; hosted Azure pipeline execution has not yet been verified.
+
+[View source and pipeline configuration](https://github.com/demrkmoore-cell/Azure-DevOps-QA-Pipeline) · [Pipeline YAML](https://github.com/demrkmoore-cell/Azure-DevOps-QA-Pipeline/tree/main/azure-pipelines)
+
 ## Execution evidence
 
 - **Spring Boot API Testing:** 17 passing tests: 6 controller tests, 10 HTTP integration tests against the running Spring Boot application with embedded Tomcat, and 1 application context test. No failures, errors, or skipped tests. [GitHub Actions](https://github.com/demrkmoore-cell/Spring-Boot-API-Testing/actions).
